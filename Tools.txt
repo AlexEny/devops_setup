@@ -1,4 +1,8 @@
 Tool List:
-1. Linux
-2. ELK
+1. Linux  - Ubuntu
+2. Elasticsearch + Logstash + Kibana
 3. Jenkins
+4. Gerrit
+5. Openshift
+6. Docker Registry
+7. Nginx
